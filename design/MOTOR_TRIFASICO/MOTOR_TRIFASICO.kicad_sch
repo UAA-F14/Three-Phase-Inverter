@@ -5,6 +5,471 @@
 	(uuid "c3a89a1e-1630-4587-ae5a-c7bed4e0bccf")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Connector:Screw_Terminal_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Screw_Terminal_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Screw_Terminal_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 2.8702) (xy 0.3302 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 3.048) (xy 0.508 2.2098)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Polarized_Small_US"
 			(pin_numbers
 				(hide yes)
@@ -514,6 +979,186 @@
 					(at 2.54 0 180)
 					(length 1.778)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:L_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 0.762 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "L_Small"
+				(at 0.762 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_Small_0_1"
+				(arc
+					(start 0 2.032)
+					(mid 0.5058 1.524)
+					(end 0 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.016)
+					(mid 0.5058 0.508)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.5058 -0.508)
+					(end 0 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.016)
+					(mid 0.5058 -1.524)
+					(end 0 -2.032)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.508)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.508)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2880,6 +3525,12 @@
 		(uuid "0862a96b-5208-4085-9805-3d306b0671da")
 	)
 	(junction
+		(at 139.7 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d812e75-241c-42c8-a4ee-0f896aa8a4c8")
+	)
+	(junction
 		(at 175.26 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2890,6 +3541,30 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "19904b07-b4b5-4be6-853e-41557ffc12fb")
+	)
+	(junction
+		(at 86.36 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a41ae41-f9ef-485f-b22d-ec7fdaf77907")
+	)
+	(junction
+		(at 139.7 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e498bbf-52e4-441c-ae9a-c55138fc1dab")
+	)
+	(junction
+		(at 38.1 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36b55b3a-0cda-4f93-83bc-429d7c0022de")
+	)
+	(junction
+		(at 71.12 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "374a6e93-8822-41ec-be3d-84e7346d2f25")
 	)
 	(junction
 		(at 175.26 74.93)
@@ -2914,6 +3589,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a5efe6f-b0ae-4fae-a298-2bec82465692")
+	)
+	(junction
+		(at 53.34 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5692e242-9b55-4a50-83b6-3475fac49027")
 	)
 	(junction
 		(at 121.92 68.58)
@@ -3000,6 +3681,12 @@
 		(uuid "c3ac7202-ebac-4fcd-8384-4471b4788f11")
 	)
 	(junction
+		(at 71.12 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d07a1304-79b3-4a0a-ba8b-9b58202abeda")
+	)
+	(junction
 		(at 166.37 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3012,6 +3699,12 @@
 		(uuid "d36ea738-4578-44a8-9aad-e0a90ec28a68")
 	)
 	(junction
+		(at 139.7 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4abe4d6-dd4f-4757-9ac0-193ba0e267b6")
+	)
+	(junction
 		(at 128.27 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3022,6 +3715,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "decd5c70-7dda-4740-a064-341871b87646")
+	)
+	(junction
+		(at 38.1 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e78d3def-3f5a-4fef-80d2-61d6d567be4c")
+	)
+	(junction
+		(at 86.36 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee429f75-d997-4f8d-a36e-6c140b7c9be4")
 	)
 	(junction
 		(at 64.77 17.78)
@@ -3046,6 +3751,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fae51310-4f2d-489f-8e69-52b8de607355")
+	)
+	(junction
+		(at 53.34 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd230f1d-7dda-4aca-b665-f057a488fd36")
 	)
 	(wire
 		(pts
@@ -3076,6 +3787,26 @@
 			(type default)
 		)
 		(uuid "0377327c-6539-4329-9adb-8e981deee133")
+	)
+	(wire
+		(pts
+			(xy 245.11 76.2) (xy 245.11 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05cd91d5-a879-46c6-af6c-972b9dced9c7")
+	)
+	(wire
+		(pts
+			(xy 139.7 179.07) (xy 139.7 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0750c566-1352-4252-a036-66e723041c8d")
 	)
 	(wire
 		(pts
@@ -3129,6 +3860,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 121.92) (xy 213.36 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b639f58-bec6-49d2-b168-6cacd3e88893")
+	)
+	(wire
+		(pts
 			(xy 175.26 20.32) (xy 175.26 21.59)
 		)
 		(stroke
@@ -3149,13 +3890,33 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 78.74) (xy 66.04 78.74)
+			(xy 34.29 180.34) (xy 31.75 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cb32285-db99-44b5-a159-f621ab74b09e")
+	)
+	(wire
+		(pts
+			(xy 68.58 92.71) (xy 66.04 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0e574946-e01f-4de5-b174-01aa030258c1")
+	)
+	(wire
+		(pts
+			(xy 200.66 115.57) (xy 200.66 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eee05f8-5fea-4db5-ba6c-a256a477f7a4")
 	)
 	(wire
 		(pts
@@ -3209,6 +3970,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 154.94) (xy 53.34 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "142bfb07-76bd-41b2-8c0d-07322e9128b4")
+	)
+	(wire
+		(pts
 			(xy 64.77 25.4) (xy 64.77 27.94)
 		)
 		(stroke
@@ -3229,7 +4000,17 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 40.64) (xy 63.5 41.91)
+			(xy 224.79 33.02) (xy 224.79 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "174f7833-d2cd-4968-a751-cf4aef2a42b9")
+	)
+	(wire
+		(pts
+			(xy 27.94 25.4) (xy 27.94 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3239,7 +4020,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 40.64) (xy 59.69 41.91)
+			(xy 24.13 25.4) (xy 24.13 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3309,6 +4090,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 154.94) (xy 86.36 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ee20dd7-b167-4e30-9bd3-7eafe78c1e76")
+	)
+	(wire
+		(pts
 			(xy 165.1 41.91) (xy 166.37 41.91)
 		)
 		(stroke
@@ -3316,6 +4107,16 @@
 			(type default)
 		)
 		(uuid "1f4bc1e2-c7b3-4c25-81cf-7e226c06e087")
+	)
+	(wire
+		(pts
+			(xy 245.11 26.67) (xy 245.11 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20cae1ab-46fc-4a0c-a70f-abf23ed327a8")
 	)
 	(wire
 		(pts
@@ -3349,7 +4150,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 40.64) (xy 66.04 41.91)
+			(xy 30.48 25.4) (xy 30.48 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3366,6 +4167,16 @@
 			(type default)
 		)
 		(uuid "29d8fef3-d639-4544-a438-1b0f9432643f")
+	)
+	(wire
+		(pts
+			(xy 29.21 154.94) (xy 71.12 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c63e87f-5902-43c8-af70-a3d70d9819a5")
 	)
 	(wire
 		(pts
@@ -3386,6 +4197,16 @@
 			(type default)
 		)
 		(uuid "30570bd5-3e44-44e4-84b3-c8d35a291948")
+	)
+	(wire
+		(pts
+			(xy 201.93 77.47) (xy 201.93 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3198cbdd-e932-4ef3-abda-a15d39028980")
 	)
 	(wire
 		(pts
@@ -3419,6 +4240,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 154.94) (xy 38.1 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3902620c-c676-4abe-88a4-8c34d81f302b")
+	)
+	(wire
+		(pts
 			(xy 119.38 29.21) (xy 120.65 29.21)
 		)
 		(stroke
@@ -3446,6 +4277,16 @@
 			(type default)
 		)
 		(uuid "3e6134f3-157c-496a-98fe-706f2269e4f9")
+	)
+	(wire
+		(pts
+			(xy 53.34 161.29) (xy 53.34 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "401262e4-8dd4-4174-b59e-6ff0c7984d84")
 	)
 	(wire
 		(pts
@@ -3479,6 +4320,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 33.02) (xy 245.11 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "440016fe-fadc-4ee9-9f89-964afe21e25e")
+	)
+	(wire
+		(pts
 			(xy 134.62 109.22) (xy 137.16 109.22)
 		)
 		(stroke
@@ -3489,6 +4340,26 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 165.1) (xy 30.48 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45347126-1243-4906-8cb5-524b5a73b8fd")
+	)
+	(wire
+		(pts
+			(xy 234.95 76.2) (xy 234.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "454b99e5-abaa-4965-bf7f-0689d0d7c932")
+	)
+	(wire
+		(pts
 			(xy 157.48 124.46) (xy 160.02 124.46)
 		)
 		(stroke
@@ -3496,6 +4367,16 @@
 			(type default)
 		)
 		(uuid "46ed256f-7320-44ee-8882-57c74ab33afa")
+	)
+	(wire
+		(pts
+			(xy 201.93 34.29) (xy 201.93 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47a47e60-5132-4f48-8140-b66c652b00f0")
 	)
 	(wire
 		(pts
@@ -3519,6 +4400,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 165.1) (xy 86.36 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bab3ba5-906e-48a4-bb87-3d11e7c9a934")
+	)
+	(wire
+		(pts
 			(xy 119.38 26.67) (xy 121.92 26.67)
 		)
 		(stroke
@@ -3539,13 +4430,43 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 68.58) (xy 66.04 68.58)
+			(xy 127 147.32) (xy 129.54 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f1583ca-d8b4-46fb-8320-9412d4525418")
+	)
+	(wire
+		(pts
+			(xy 86.36 154.94) (xy 91.44 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f87fc91-9108-4301-8701-f0de633d9c68")
+	)
+	(wire
+		(pts
+			(xy 68.58 82.55) (xy 66.04 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "519eaea1-ac9a-4e08-a2eb-9a53daf5501c")
+	)
+	(wire
+		(pts
+			(xy 214.63 76.2) (xy 214.63 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "535328f5-e01d-44bc-81b7-596f0c34d742")
 	)
 	(wire
 		(pts
@@ -3559,7 +4480,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 66.04) (xy 64.77 66.04)
+			(xy 68.58 80.01) (xy 64.77 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3569,7 +4490,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 71.12) (xy 64.77 71.12)
+			(xy 68.58 85.09) (xy 64.77 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3629,6 +4550,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 115.57) (xy 243.84 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ece7101-7a4c-47b5-9ba8-8e42003e4ceb")
+	)
+	(wire
+		(pts
 			(xy 91.44 76.2) (xy 93.98 76.2)
 		)
 		(stroke
@@ -3669,6 +4600,36 @@
 	)
 	(wire
 		(pts
+			(xy 200.66 123.19) (xy 200.66 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67b9a2fe-cccf-485d-8ebd-001dc98e60ba")
+	)
+	(wire
+		(pts
+			(xy 214.63 33.02) (xy 214.63 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67ef5d18-fa19-4346-a8b5-c8ee6079d9cb")
+	)
+	(wire
+		(pts
+			(xy 213.36 115.57) (xy 213.36 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68481d77-4fe4-47a4-b92a-2e10a768733e")
+	)
+	(wire
+		(pts
 			(xy 166.37 89.535) (xy 175.26 89.535)
 		)
 		(stroke
@@ -3699,7 +4660,27 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 73.66) (xy 66.04 73.66)
+			(xy 224.79 26.67) (xy 224.79 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7055b6f2-14da-4f54-a389-846868afd9cf")
+	)
+	(wire
+		(pts
+			(xy 139.7 162.56) (xy 142.24 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7246e665-8165-4d1f-9348-756915f21dff")
+	)
+	(wire
+		(pts
+			(xy 68.58 87.63) (xy 66.04 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3789,7 +4770,17 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 76.2) (xy 64.77 76.2)
+			(xy 34.29 175.26) (xy 31.75 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be5f893-11e6-46ff-8cbb-c76c868a3e00")
+	)
+	(wire
+		(pts
+			(xy 68.58 90.17) (xy 64.77 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3806,6 +4797,26 @@
 			(type default)
 		)
 		(uuid "7f26e01b-78e9-4d5e-8d67-fe2f6d495932")
+	)
+	(wire
+		(pts
+			(xy 139.7 147.32) (xy 142.24 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8007a0f4-e437-4307-afd9-6b72f52bc31b")
+	)
+	(wire
+		(pts
+			(xy 139.7 153.67) (xy 139.7 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8053cf5b-baa0-41f2-ac93-8fd174c51b67")
 	)
 	(wire
 		(pts
@@ -3826,6 +4837,26 @@
 			(type default)
 		)
 		(uuid "82f49805-0f33-495f-8ebb-ed6f151cbb07")
+	)
+	(wire
+		(pts
+			(xy 201.93 26.67) (xy 201.93 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c2b1ac-3148-4382-8a89-ff1418338edb")
+	)
+	(wire
+		(pts
+			(xy 201.93 69.85) (xy 201.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84ffe0cd-cba7-4ab7-995d-fac410f00a59")
 	)
 	(wire
 		(pts
@@ -3859,6 +4890,26 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 177.8) (xy 134.62 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8724ca53-67cd-4ddb-b99a-6ecb0ae1f1c5")
+	)
+	(wire
+		(pts
+			(xy 34.29 177.8) (xy 31.75 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87bfbe06-44e5-462c-8954-c70a73733ebb")
+	)
+	(wire
+		(pts
 			(xy 134.62 118.11) (xy 134.62 119.38)
 		)
 		(stroke
@@ -3879,6 +4930,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 154.94) (xy 86.36 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cae3916-0f80-41cd-818a-dae12050b363")
+	)
+	(wire
+		(pts
 			(xy 121.92 107.95) (xy 121.92 109.22)
 		)
 		(stroke
@@ -3889,6 +4950,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 69.85) (xy 214.63 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f04e918-609c-42b7-b2d7-baf9be664b71")
+	)
+	(wire
+		(pts
 			(xy 135.89 35.56) (xy 135.89 36.83)
 		)
 		(stroke
@@ -3896,6 +4967,16 @@
 			(type default)
 		)
 		(uuid "906c40da-3e17-404f-8e3f-3b78928d5db8")
+	)
+	(wire
+		(pts
+			(xy 234.95 33.02) (xy 234.95 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9171b18b-ec54-490b-9940-7e96b14b3669")
 	)
 	(wire
 		(pts
@@ -3919,6 +5000,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 154.94) (xy 71.12 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a0fa50b-e287-425d-8625-5625641fb4a5")
+	)
+	(wire
+		(pts
 			(xy 175.26 102.87) (xy 175.26 104.14)
 		)
 		(stroke
@@ -3939,6 +5030,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 162.56) (xy 134.62 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9beea4b3-7a88-4631-b40b-b85d8012f648")
+	)
+	(wire
+		(pts
 			(xy 166.37 67.31) (xy 167.64 67.31)
 		)
 		(stroke
@@ -3949,7 +5050,17 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 40.64) (xy 71.12 41.91)
+			(xy 96.52 165.1) (xy 99.06 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cb57069-c62e-41da-9a93-404e159ee347")
+	)
+	(wire
+		(pts
+			(xy 35.56 25.4) (xy 35.56 26.67)
 		)
 		(stroke
 			(width 0)
@@ -3969,7 +5080,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 40.64) (xy 68.58 41.91)
+			(xy 33.02 25.4) (xy 33.02 26.67)
 		)
 		(stroke
 			(width 0)
@@ -4006,6 +5117,26 @@
 			(type default)
 		)
 		(uuid "a43519fb-fdda-4dc1-bc21-3c9d453d587e")
+	)
+	(wire
+		(pts
+			(xy 243.84 121.92) (xy 243.84 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7b4d728-a0e6-4a89-b03e-857e73f842cc")
+	)
+	(wire
+		(pts
+			(xy 30.48 165.1) (xy 38.1 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f0a92b-1969-49af-94d4-3f48b267a96e")
 	)
 	(wire
 		(pts
@@ -4059,6 +5190,36 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 177.8) (xy 142.24 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aec5a6d0-4e40-4c83-b260-d0103ee573c0")
+	)
+	(wire
+		(pts
+			(xy 38.1 165.1) (xy 53.34 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b07794d9-e8f0-4691-a8c4-1a38d2c8c56e")
+	)
+	(wire
+		(pts
+			(xy 233.68 115.57) (xy 233.68 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b155d231-5d07-4833-ae71-71d4bcc221a1")
+	)
+	(wire
+		(pts
 			(xy 107.95 130.81) (xy 107.95 132.08)
 		)
 		(stroke
@@ -4099,6 +5260,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 177.8) (xy 129.54 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b669e6ad-2863-416b-8d8e-8302279460bb")
+	)
+	(wire
+		(pts
 			(xy 107.95 88.9) (xy 107.95 90.17)
 		)
 		(stroke
@@ -4119,6 +5290,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 26.67) (xy 234.95 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8174754-a06a-466c-a923-12b2f8423e10")
+	)
+	(wire
+		(pts
 			(xy 134.62 68.58) (xy 137.16 68.58)
 		)
 		(stroke
@@ -4129,6 +5310,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 168.91) (xy 139.7 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8ccbae8-7f5f-4bc6-9945-6f09329ab706")
+	)
+	(wire
+		(pts
 			(xy 128.27 77.47) (xy 128.27 78.74)
 		)
 		(stroke
@@ -4136,6 +5327,16 @@
 			(type default)
 		)
 		(uuid "baa0f61e-f8d3-43b8-bd53-e3526e27532a")
+	)
+	(wire
+		(pts
+			(xy 234.95 69.85) (xy 234.95 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa85221-9ca7-4314-8d10-8d2d8dcee5bb")
 	)
 	(wire
 		(pts
@@ -4219,6 +5420,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 148.59) (xy 139.7 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3025b7c-1108-4830-90da-003b38b8064c")
+	)
+	(wire
+		(pts
 			(xy 119.38 39.37) (xy 121.92 39.37)
 		)
 		(stroke
@@ -4239,6 +5450,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 121.92) (xy 223.52 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c59ce4fc-c4be-4d70-b104-89db482364f7")
+	)
+	(wire
+		(pts
 			(xy 107.95 90.17) (xy 107.95 91.44)
 		)
 		(stroke
@@ -4246,6 +5467,16 @@
 			(type default)
 		)
 		(uuid "c97ee65a-d66d-47e4-bad9-83a987cee4e1")
+	)
+	(wire
+		(pts
+			(xy 224.79 69.85) (xy 224.79 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9d70c81-3b2b-4bff-8450-cd3ff31b6ded")
 	)
 	(wire
 		(pts
@@ -4266,6 +5497,46 @@
 			(type default)
 		)
 		(uuid "ca5cca5a-48ad-4acb-aa1b-732cb9739bb1")
+	)
+	(wire
+		(pts
+			(xy 139.7 184.15) (xy 139.7 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9af801-c2bb-4b29-9dcf-646ce306b6b3")
+	)
+	(wire
+		(pts
+			(xy 127 162.56) (xy 129.54 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cabee07f-4efd-4a64-bef5-3513cdb42a39")
+	)
+	(wire
+		(pts
+			(xy 38.1 161.29) (xy 38.1 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd342c6d-f604-4da8-b8af-ad7cebcadfb6")
+	)
+	(wire
+		(pts
+			(xy 139.7 147.32) (xy 134.62 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd3dc504-0a8b-42d6-b1a5-d0a31a64d30f")
 	)
 	(wire
 		(pts
@@ -4319,6 +5590,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 157.48) (xy 29.21 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc63187e-652a-4c2b-97c2-f95970555021")
+	)
+	(wire
+		(pts
 			(xy 109.22 46.99) (xy 109.22 48.26)
 		)
 		(stroke
@@ -4329,6 +5610,16 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 76.2) (xy 224.79 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e174320b-dc5c-44da-be37-7506e86b787c")
+	)
+	(wire
+		(pts
 			(xy 128.27 68.58) (xy 128.27 72.39)
 		)
 		(stroke
@@ -4336,6 +5627,36 @@
 			(type default)
 		)
 		(uuid "e36b64b1-43aa-43d9-9ac7-58c5f6a6a0c2")
+	)
+	(wire
+		(pts
+			(xy 53.34 165.1) (xy 53.34 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e39ce2f3-e586-4d20-9c16-3f2c1a766b6d")
+	)
+	(wire
+		(pts
+			(xy 223.52 115.57) (xy 223.52 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3d27728-d177-47fd-9b45-326e50390fb4")
+	)
+	(wire
+		(pts
+			(xy 214.63 26.67) (xy 214.63 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e50710af-834a-4a22-bbd5-af5a101d59ab")
 	)
 	(wire
 		(pts
@@ -4379,6 +5700,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 121.92) (xy 233.68 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec24536a-6888-4f7c-bc24-57d8df1f5873")
+	)
+	(wire
+		(pts
 			(xy 175.26 74.93) (xy 175.26 77.47)
 		)
 		(stroke
@@ -4386,6 +5717,16 @@
 			(type default)
 		)
 		(uuid "ed38edd4-0cc6-4d4b-92d8-f89bf565f052")
+	)
+	(wire
+		(pts
+			(xy 71.12 161.29) (xy 71.12 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edc9d9d8-6921-4e7e-933c-420b2d533b45")
 	)
 	(wire
 		(pts
@@ -4426,6 +5767,16 @@
 			(type default)
 		)
 		(uuid "f0fe1893-be5a-407e-96d9-7add01015802")
+	)
+	(wire
+		(pts
+			(xy 139.7 163.83) (xy 139.7 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1354176-cb3a-4e0f-8a9b-dd4403576d9a")
 	)
 	(wire
 		(pts
@@ -4499,6 +5850,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 69.85) (xy 245.11 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa72a4ae-5ff5-46f6-98c4-5fec4954e63f")
+	)
+	(wire
+		(pts
 			(xy 101.6 121.92) (xy 101.6 130.81)
 		)
 		(stroke
@@ -4519,6 +5880,26 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 165.1) (xy 71.12 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd25b49f-9d91-43d5-a692-04c6b4530946")
+	)
+	(wire
+		(pts
+			(xy 71.12 165.1) (xy 91.44 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe308690-e43c-474d-91db-3f4f0c060614")
+	)
+	(wire
+		(pts
 			(xy 102.87 81.28) (xy 101.6 81.28)
 		)
 		(stroke
@@ -4528,7 +5909,7 @@
 		(uuid "ffda273e-6ecf-4082-a64c-7f5928f1e31e")
 	)
 	(image
-		(at 310.134 70.358)
+		(at 404.114 79.248)
 		(uuid "f271902b-9e8b-4ae5-b33d-09ab2355c83c")
 		(data "iVBORw0KGgoAAAANSUhEUgAACUwAAAaUCAIAAACuBVOBAAAAA3NCSVQICAjb4U/gAAAgAElEQVR4"
 			"nOzddZyUxQPH8dnb6064Trq7QaSkO0W6sZBUEBEQBAkRRJCSbpCSEpCuoxtud6+7u/Z2f388uL91"
@@ -12835,8 +14216,18 @@
 		)
 		(uuid "0f20db4f-789a-430c-8262-cf1b06b9c805")
 	)
+	(label "L_OUT"
+		(at 127 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1050856a-338a-4da1-9cde-e6fdaeb4a947")
+	)
 	(label "PWM2LO"
-		(at 68.58 73.66 0)
+		(at 68.58 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12885,8 +14276,18 @@
 		)
 		(uuid "24a4448f-d351-4682-b717-6eec239724cb")
 	)
+	(label "M_F"
+		(at 142.24 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29292887-90ed-4a76-b722-69970acc0ffe")
+	)
 	(label "PWM3LO"
-		(at 68.58 78.74 0)
+		(at 68.58 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12905,6 +14306,16 @@
 		)
 		(uuid "36ca6fff-2b49-4226-82b7-b16d4e704eca")
 	)
+	(label "N_F"
+		(at 139.7 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "37331992-ab3d-4ba2-8a50-4b732df12488")
+	)
 	(label "PWM2HO"
 		(at 91.44 76.2 180)
 		(effects
@@ -12916,7 +14327,7 @@
 		(uuid "414caf1a-2830-4f96-b664-4984a0e9ffe6")
 	)
 	(label "PWM1LO"
-		(at 68.58 68.58 0)
+		(at 68.58 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12936,7 +14347,7 @@
 		(uuid "437b4afb-0d58-43af-8659-56b539a8ee8c")
 	)
 	(label "PWM1HO"
-		(at 68.58 66.04 0)
+		(at 68.58 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12945,8 +14356,18 @@
 		)
 		(uuid "444bf289-7cc0-49d4-a6ab-d4244935b4fa")
 	)
+	(label "L_F"
+		(at 142.24 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fa924fa-66ea-4789-b42b-d2a287e92d63")
+	)
 	(label "PWM3HO"
-		(at 68.58 76.2 0)
+		(at 68.58 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12954,6 +14375,26 @@
 			(justify left bottom)
 		)
 		(uuid "5b2e45ac-2d75-4739-ad5c-407d975daa4f")
+	)
+	(label "N_F"
+		(at 139.7 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77b398b5-06aa-46ef-83d7-3b20e187da8e")
+	)
+	(label "L_F"
+		(at 34.29 180.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78e7c05e-a789-4539-835c-f4192adf838c")
 	)
 	(label "GDL_2"
 		(at 119.38 83.82 0)
@@ -12965,6 +14406,16 @@
 		)
 		(uuid "79789977-e1be-4116-8643-f168596fb765")
 	)
+	(label "M_F"
+		(at 34.29 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "83538991-abe0-42c4-acc8-6b3379a6e003")
+	)
 	(label "GDL_1"
 		(at 157.48 41.91 180)
 		(effects
@@ -12974,6 +14425,16 @@
 			(justify right bottom)
 		)
 		(uuid "87c5d895-9abb-4945-a021-677fce1d2472")
+	)
+	(label "U_OUT"
+		(at 127 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8cd89704-28ef-440c-97cc-9f9a4fa18724")
 	)
 	(label "PWM1HO"
 		(at 92.71 34.29 180)
@@ -12994,6 +14455,26 @@
 			(justify right bottom)
 		)
 		(uuid "92025bb1-7169-46e6-ac1d-0b8a3cb39dc2")
+	)
+	(label "U_F"
+		(at 142.24 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "934a390e-5409-424e-b392-90bdde6b8f1d")
+	)
+	(label "M_OUT"
+		(at 127 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99d2a153-57f4-466d-9c94-ae473d208a40")
 	)
 	(label "GDL_3"
 		(at 119.38 124.46 0)
@@ -13045,8 +14526,18 @@
 		)
 		(uuid "dad5cae4-13cb-4e2e-a4f0-9d176156989a")
 	)
+	(label "N_F"
+		(at 139.7 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "df3d1a59-868b-4780-b12c-da7a10754f8b")
+	)
 	(label "PWM2HO"
-		(at 68.58 71.12 0)
+		(at 68.58 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13075,6 +14566,16 @@
 		)
 		(uuid "ed7a2e1d-e660-4bce-9a8e-12e89a8118b3")
 	)
+	(label "U_F"
+		(at 34.29 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7810c55-0d65-4cdd-aaec-99ed43602a1b")
+	)
 	(label "L_OUT"
 		(at 137.16 109.22 0)
 		(effects
@@ -13097,7 +14598,7 @@
 	)
 	(global_label "CH1"
 		(shape input)
-		(at 64.77 66.04 180)
+		(at 64.77 80.01 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13107,7 +14608,7 @@
 		)
 		(uuid "37ab3dfb-3cc5-407b-b9b0-cd9c868aa3a9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9748 66.04 0)
+			(at 57.9748 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13169,7 +14670,7 @@
 	)
 	(global_label "CH2N"
 		(shape input)
-		(at 66.04 73.66 180)
+		(at 66.04 87.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13179,7 +14680,7 @@
 		)
 		(uuid "423e70de-87da-408b-8a70-4c50c83729fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9143 73.66 0)
+			(at 57.9143 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13193,7 +14694,7 @@
 	)
 	(global_label "CH3N"
 		(shape input)
-		(at 66.04 78.74 180)
+		(at 66.04 92.71 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13203,7 +14704,7 @@
 		)
 		(uuid "5d7dc8b2-f0a8-4b87-bfe5-651eb84c2a37")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9143 78.74 0)
+			(at 57.9143 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13217,7 +14718,7 @@
 	)
 	(global_label "CH3"
 		(shape input)
-		(at 64.77 76.2 180)
+		(at 64.77 90.17 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13227,7 +14728,7 @@
 		)
 		(uuid "67c68db4-3d28-41f0-83e0-51a4046dbeb1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9748 76.2 0)
+			(at 57.9748 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13313,7 +14814,7 @@
 	)
 	(global_label "CH1N"
 		(shape input)
-		(at 66.04 68.58 180)
+		(at 66.04 82.55 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13323,7 +14824,7 @@
 		)
 		(uuid "9a14960f-aef8-47cc-9b67-0cc523529770")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9143 68.58 0)
+			(at 57.9143 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13361,7 +14862,7 @@
 	)
 	(global_label "CH2"
 		(shape input)
-		(at 64.77 71.12 180)
+		(at 64.77 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13371,7 +14872,7 @@
 		)
 		(uuid "ff58aedc-b6ca-46c5-96a2-1e1b4b396fa8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.9748 71.12 0)
+			(at 57.9748 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13536,6 +15037,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 224.79 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03a96a79-6f4d-424e-80fc-4b3f2872bdfb")
+		(property "Reference" "#PWR036"
+			(at 224.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 224.79 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 224.79 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fec6dbf9-cbe9-4c51-a4c3-a6a4ec6fe210")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -13885,6 +15464,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 213.36 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1559ae40-0ff9-4eda-8277-c628b81fd7a1")
+		(property "Reference" "#PWR058"
+			(at 213.36 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 216.916 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04f6f056-5812-4ddf-8a92-f78922aac9aa")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:IRF540N")
 		(at 172.72 26.67 0)
 		(unit 1)
@@ -13973,8 +15630,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 66.04 41.91 180)
+		(lib_id "power:GND")
+		(at 201.93 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13982,9 +15639,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1b6f2bcf-0a20-447c-b4b1-57e61e1e7230")
-		(property "Reference" "#PWR031"
-			(at 66.04 38.1 0)
+		(uuid "177eea39-11db-4239-b872-140b4102bb9a")
+		(property "Reference" "#PWR046"
+			(at 201.93 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13994,8 +15651,8 @@
 				)
 			)
 		)
-		(property "Value" "+VBUS"
-			(at 66.04 48.26 90)
+		(property "Value" "GND_L"
+			(at 202.438 81.534 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14005,7 +15662,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 41.91 0)
+			(at 201.93 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14016,7 +15673,322 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 41.91 0)
+			(at 201.93 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2515917-4553-46f9-939d-c8df6e5411d5")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR046")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 245.11 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18188e94-fdfd-4ed3-8884-11521d011a64")
+		(property "Reference" "C16"
+			(at 247.65 29.3369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 247.65 31.8769 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 249.936 34.036 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a9b59d9d-6b91-4658-bc41-1b9e73b37df5")
+		)
+		(pin "1"
+			(uuid "e70f260f-6533-4e87-ae6e-b737a5b7d716")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 234.95 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b5288ef-13df-4c4e-8f86-c66cdadcfd2d")
+		(property "Reference" "C22"
+			(at 237.49 71.9581 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 237.49 74.4981 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 239.776 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "890e5221-2e36-43ce-bfd4-74e099610dc8")
+		)
+		(pin "1"
+			(uuid "c268c24d-8e9e-4a39-b30c-52ca18cfd72b")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 224.79 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b69ca6b-e88c-4e33-8092-9eb9b2703718")
+		(property "Reference" "#PWR040"
+			(at 224.79 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 228.346 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.79 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d1a2d6a-687e-488b-a8af-b00d51b05cab")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 30.48 26.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b6f2bcf-0a20-447c-b4b1-57e61e1e7230")
+		(property "Reference" "#PWR031"
+			(at 30.48 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 30.48 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14027,7 +15999,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 66.04 41.91 0)
+			(at 30.48 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14129,7 +16101,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 71.12 41.91 180)
+		(at 35.56 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14139,7 +16111,7 @@
 		(dnp no)
 		(uuid "21e3a075-339a-4990-aff2-2068f137eef0")
 		(property "Reference" "#PWR032"
-			(at 71.12 38.1 0)
+			(at 35.56 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14150,7 +16122,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 71.12 46.99 90)
+			(at 35.56 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14160,7 +16132,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 41.91 0)
+			(at 35.56 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14171,7 +16143,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 41.91 0)
+			(at 35.56 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14182,7 +16154,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 71.12 41.91 0)
+			(at 35.56 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14199,6 +16171,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 214.63 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "226092ae-a0c2-4416-8854-94604e76fa41")
+		(property "Reference" "#PWR047"
+			(at 214.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 214.63 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 214.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ccb8659-bdbb-403d-8c4d-afca35f0cf5a")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -14451,7 +16501,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 34.29 39.37 0)
+		(at 234.95 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14459,86 +16509,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "3094a948-246a-434d-a05c-71c62b9a55c1")
-		(property "Reference" "#PWR029"
-			(at 34.29 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND_L"
-			(at 30.226 41.402 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 34.29 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 34.29 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 34.29 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc603759-5982-43bc-8e95-931eecb9f527")
-		)
-		(instances
-			(project "MOTOR_TRIFASICO"
-				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
-					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 39.37 39.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "314ad9fc-2139-4857-b614-f5915d371665")
-		(property "Reference" "#PWR010"
-			(at 39.37 45.72 0)
+		(uuid "265628ef-1f54-4560-8d42-d60187a8db8c")
+		(property "Reference" "#PWR042"
+			(at 234.95 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14549,7 +16522,7 @@
 			)
 		)
 		(property "Value" "GND_P"
-			(at 47.498 41.402 0)
+			(at 238.506 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14560,7 +16533,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 39.37 0)
+			(at 234.95 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14571,7 +16544,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 39.37 0)
+			(at 234.95 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +16555,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 39.37 39.37 0)
+			(at 234.95 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14593,12 +16566,245 @@
 			)
 		)
 		(pin "1"
-			(uuid "bc5a60ec-1a0d-4a69-aaee-1a3c1760c196")
+			(uuid "79179ce6-d5dc-4337-bfbf-1b8b4adf2ecd")
 		)
 		(instances
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
-					(reference "#PWR010")
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 201.93 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "270c04f1-6d5a-40c5-b6b7-7494eb68b9ed")
+		(property "Reference" "#PWR015"
+			(at 201.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 201.93 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 201.93 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dd0abdef-152c-439f-8fe9-19216405accb")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 234.95 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29d17625-d90a-4155-acab-07768236a1eb")
+		(property "Reference" "#PWR038"
+			(at 234.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 234.95 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 234.95 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "beb27ead-515c-4fa9-b288-4716ccaf9538")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30f28ff2-c39d-49fa-9282-567f046c6dba")
+		(property "Reference" "#PWR029"
+			(at 99.06 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_L"
+			(at 103.886 167.132 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44e0554f-5c09-4503-9ad9-d6d73e7325e4")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -14683,8 +16889,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:PWR_FLAG")
-		(at 68.58 40.64 0)
+		(lib_id "Device:C_Small_US")
+		(at 200.66 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14692,32 +16898,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "36b5acbc-8e2c-420a-8ee4-72a5883a503c")
-		(property "Reference" "#FLG04"
-			(at 68.58 40.64 0)
-			(hide yes)
+		(uuid "35ceffcf-3092-4652-b3e9-fa93db3f634b")
+		(property "Reference" "C24"
+			(at 203.2 118.2369 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 68.58 35.56 0)
-			(hide yes)
+		(property "Value" "100nF"
+			(at 203.2 120.7769 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_fab:HTSSOP-16"
-			(at 68.58 40.64 0)
+		(property "Footprint" ""
+			(at 200.66 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14728,7 +16933,167 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 40.64 0)
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25V"
+			(at 205.105 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4222dda9-4f01-4c6e-8dd4-ba874efa2d6a")
+		)
+		(pin "1"
+			(uuid "e77626c7-bc17-44a2-8627-fb567f6663a1")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 243.84 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35e374c1-0c4c-4f91-9663-1d60557af9f2")
+		(property "Reference" "#PWR064"
+			(at 243.84 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 247.396 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 243.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e8d754c-0f1d-4e26-9040-65fe32980e2f")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_fab:PWR_FLAG")
+		(at 33.02 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36b5acbc-8e2c-420a-8ee4-72a5883a503c")
+		(property "Reference" "#FLG04"
+			(at 33.02 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 33.02 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_fab:HTSSOP-16"
+			(at 33.02 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14739,7 +17104,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 68.58 40.64 0)
+			(at 33.02 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14756,6 +17121,166 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 243.84 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39226b26-8954-4ae6-9a00-48bfd31c5ccb")
+		(property "Reference" "#PWR063"
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 243.84 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 243.84 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b683998-ffb0-4da4-aef5-ddd628603a53")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 223.52 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d3a5206-315c-42a2-a944-f4417a38c341")
+		(property "Reference" "C26"
+			(at 226.06 118.2369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 226.06 120.7769 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 223.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "465a2cd6-03b6-4663-b753-f2e3c475a7b8")
+		)
+		(pin "1"
+			(uuid "7738fcd8-6631-4a57-a81a-3afe8e2134fa")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -14841,6 +17366,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 93.98 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e7645e8-1bef-4156-ad4c-f6f1e62c50c1")
+		(property "Reference" "NT1"
+			(at 93.98 163.576 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 90.678 166.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 93.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 93.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ac3c51a-b23a-4c27-816a-b1046532117d")
+		)
+		(pin "2"
+			(uuid "43c949cd-9e56-4927-b06d-2be5f08ca3c9")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "NT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 201.93 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4210d4fb-7982-4f80-8521-1268f7c8bdf2")
+		(property "Reference" "C14"
+			(at 204.47 29.3369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 204.47 31.8769 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25V"
+			(at 206.375 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0665335e-d853-44f9-9fc0-2423b7f18f9e")
+		)
+		(pin "1"
+			(uuid "4eb8a088-5991-4ec4-b57b-e4ffbecb72ab")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 166.37 71.12 180)
 		(unit 1)
@@ -14916,6 +17601,486 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 245.11 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4364b13f-a33c-4c7f-ac9b-61c941f34462")
+		(property "Reference" "C23"
+			(at 247.65 72.5169 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 247.65 75.0569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 249.936 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "772fbd88-998b-46a6-8d4b-d5c917baebd1")
+		)
+		(pin "1"
+			(uuid "6343b7f6-f9dc-4445-a744-7155d790d1e8")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 213.36 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45742f75-3d52-4b29-a30e-84ab7570ee4f")
+		(property "Reference" "#PWR057"
+			(at 213.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 213.36 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 213.36 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a80bbc36-ed9d-4a94-b9ea-4ccd935a778f")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L_Small")
+		(at 132.08 177.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49335358-5806-42f9-806a-cddb9bd5e52b")
+		(property "Reference" "L3"
+			(at 132.08 172.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L_Small"
+			(at 132.08 175.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor, small symbol"
+			(at 132.08 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee1374a3-e7aa-4cb5-81d9-9691f4638e00")
+		)
+		(pin "2"
+			(uuid "6795d91a-506a-4067-9ddd-fab1c14db243")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 214.63 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a4a979d-52cd-47a8-aaf4-4b0f991875b8")
+		(property "Reference" "C20"
+			(at 217.17 71.9581 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 217.17 74.4981 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 214.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fb74494b-b0d0-4b0c-aa83-0bd59f2e6e42")
+		)
+		(pin "1"
+			(uuid "07a7c5e8-81f2-4f23-9610-ac45008043f6")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 233.68 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c21c562-df76-4af6-8305-d99a41c06d24")
+		(property "Reference" "C27"
+			(at 236.22 117.6781 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 236.22 120.2181 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 238.506 122.174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ba86cca-346b-4249-983e-88ceb4df1639")
+		)
+		(pin "1"
+			(uuid "27b30dac-517a-40ed-b973-3e513d123a32")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 139.7 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c37a33d-7436-451d-9087-34fb06604c58")
+		(property "Reference" "C11"
+			(at 142.24 149.9869 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 142.24 152.5269 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "63V Pelicula"
+			(at 147.574 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d301175f-34e7-4da3-a9e5-5d126c58c745")
+		)
+		(pin "1"
+			(uuid "0187fa0a-83f9-4864-9f9f-1df8d2161d9e")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -15198,6 +18363,160 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 53.34 76.2879 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "543446cc-d53b-4b3c-8962-898ca63103d9")
+		(property "Reference" "#PWR069"
+			(at 59.69 76.2879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_L"
+			(at 59.182 76.2879 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 76.2879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 76.2879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 76.2879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "022a1f4d-d852-43e5-b0bf-3323cb616af5")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 33.02 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "55188276-651f-4878-9d45-591be33072de")
+		(property "Reference" "#PWR066"
+			(at 36.83 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 27.94 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 33.02 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc1b3d60-5055-4f29-9d72-daa8f278ce79")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR066")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 120.65 121.92 270)
 		(unit 1)
@@ -15357,6 +18676,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 234.95 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c6c82b9-c95b-449b-a3c6-f7d1d23018e4")
+		(property "Reference" "#PWR052"
+			(at 234.95 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 238.506 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 234.95 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b961cfa-5231-4a48-bba8-4ef913fe2f45")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 166.37 128.27 180)
 		(unit 1)
@@ -15438,19 +18835,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 36.83 39.37 0)
+		(lib_id "power:GND")
+		(at 233.68 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d62a360-0aa1-442c-b412-e84ec43c02c3")
-		(property "Reference" "NT1"
-			(at 36.83 34.29 0)
+		(uuid "5c8f312d-3446-4375-a160-3fc66c0b1406")
+		(property "Reference" "#PWR062"
+			(at 233.68 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15459,18 +18856,19 @@
 				)
 			)
 		)
-		(property "Value" "NetTie_2"
-			(at 36.83 36.83 0)
+		(property "Value" "GND_P"
+			(at 237.236 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 39.37 0)
+			(at 233.68 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15481,7 +18879,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 39.37 0)
+			(at 233.68 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15491,8 +18889,8 @@
 				)
 			)
 		)
-		(property "Description" "Net tie, 2 pins"
-			(at 36.83 39.37 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15503,15 +18901,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5e7237d8-7814-4cb2-a93f-c447bc30d8e8")
-		)
-		(pin "2"
-			(uuid "c46eac46-5d9d-46ca-bdbb-a0ac41385edc")
+			(uuid "c53c3156-5ed1-4c2c-b605-debb15e77dd0")
 		)
 		(instances
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
-					(reference "NT1")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -15596,6 +18991,163 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
+		(at 224.79 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5efe8492-ab82-416d-8d33-5a8aaa024920")
+		(property "Reference" "#PWR049"
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 224.79 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 224.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53aaf297-c754-4378-9561-35043d0ab49b")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 91.44 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "60851e41-b7c6-44ee-ab52-89fd9187a35a")
+		(property "Reference" "#PWR034"
+			(at 87.63 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 95.25 154.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 91.44 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e9a53be-cc60-4928-aac5-873b63725071")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
 		(at 121.92 20.32 0)
 		(unit 1)
 		(body_style 1)
@@ -15667,6 +19219,248 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 214.63 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62d1914c-55db-422b-b600-004683e0584a")
+		(property "Reference" "C17"
+			(at 217.17 28.7781 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 217.17 31.3181 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "54bf6bb4-d8a4-499e-9b06-8e4b488a6290")
+		)
+		(pin "1"
+			(uuid "370c2354-3467-4952-97a8-c8ddb0b9de74")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 71.12 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64b3e5f8-6890-4538-b065-01abb7c24b20")
+		(property "Reference" "R19"
+			(at 73.66 157.4799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 73.66 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.5 W"
+			(at 75.692 162.306 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ba0ffbd-3911-4bcb-8d39-e98d07a48bb2")
+		)
+		(pin "2"
+			(uuid "3cc389bf-b6eb-4b95-8cf3-eda6eb5fae67")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 243.84 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "656ddbb5-97a2-41a5-85eb-9a1468bdb194")
+		(property "Reference" "C28"
+			(at 246.38 118.2369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 246.38 120.7769 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 248.666 122.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cf663f6c-4e81-49c8-bdd4-3496d9d5b1ff")
+		)
+		(pin "1"
+			(uuid "4a1a22b3-24eb-4cfa-86ae-6a2cb7e66a41")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -15952,7 +19746,7 @@
 	)
 	(symbol
 		(lib_id "PCM_fab:PWR_FLAG")
-		(at 66.04 40.64 0)
+		(at 30.48 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15963,7 +19757,7 @@
 		(fields_autoplaced yes)
 		(uuid "68898942-a1ec-489e-a085-83729ff1775b")
 		(property "Reference" "#FLG03"
-			(at 66.04 40.64 0)
+			(at 30.48 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15974,7 +19768,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 66.04 35.56 0)
+			(at 30.48 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15985,7 +19779,7 @@
 			)
 		)
 		(property "Footprint" "PCM_fab:HTSSOP-16"
-			(at 66.04 40.64 0)
+			(at 30.48 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15996,7 +19790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 40.64 0)
+			(at 30.48 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16007,7 +19801,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 66.04 40.64 0)
+			(at 30.48 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16024,6 +19818,242 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 245.11 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a11e923-f003-48ee-8e39-49072d33fb31")
+		(property "Reference" "#PWR053"
+			(at 245.11 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 245.11 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 245.11 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6aef61bd-4a89-4b79-aa7e-8d05d583d1af")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 24.13 154.94 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a347aaf-51c9-4e6b-b6ea-1938af853877")
+		(property "Reference" "J1"
+			(at 24.384 150.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VOLTAGE_SOURCE"
+			(at 24.384 148.082 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 24.13 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c8bec7ee-5e70-4ef5-9543-6c9c530cd072")
+		)
+		(pin "1"
+			(uuid "7bcdc58c-c9e5-4a54-8c62-a93093122f6f")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a5aa7f3-8075-4be6-a332-cbcca1da074a")
+		(property "Reference" "#PWR048"
+			(at 214.63 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 218.186 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 214.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50b8edd4-e099-45ad-b980-1c1434d605bd")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -16209,6 +20239,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 234.95 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ec60bc9-a5cc-476c-a2c1-d033d50c950e")
+		(property "Reference" "C18"
+			(at 237.49 28.7781 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 237.49 31.3181 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100 V"
+			(at 239.776 33.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fbc33c56-d740-49ab-848c-970161ad9190")
+		)
+		(pin "1"
+			(uuid "e1cbdea3-e36f-4a80-b273-7fa2f682bb90")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 53.34 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7225c2ad-039c-47db-abc4-79e96d8bdb64")
+		(property "Reference" "C10"
+			(at 55.88 157.6069 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF"
+			(at 55.88 160.1469 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V"
+			(at 57.785 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b9b717bd-8c49-4a67-aa4c-0dfe50700f06")
+		)
+		(pin "1"
+			(uuid "45a7a361-cde9-4f6b-b1a9-3e9250ed3ac9")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 111.76 49.53 0)
 		(unit 1)
@@ -16281,6 +20471,163 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:SS14")
+		(at 86.36 160.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e4fc94e-6660-4098-bcea-7c44906b0941")
+		(property "Reference" "D5"
+			(at 92.71 157.734 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TVS 24V"
+			(at 91.44 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 81.915 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
+			(at 86.36 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 1A Schottky Diode, SMA"
+			(at 86.36 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24be1781-3df4-40f0-a7cd-225a0f8e96cc")
+		)
+		(pin "2"
+			(uuid "0100cd87-049e-4734-942b-cc3bac41d262")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 214.63 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "879cfabe-2356-4043-9d76-cd079a6b291e")
+		(property "Reference" "#PWR037"
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 214.63 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 214.63 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4952f43-726a-49dd-8724-5104e560171e")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -16369,6 +20716,165 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized_Small_US")
+		(at 213.36 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89377e9c-1eda-4eda-8c51-88b2db54c73a")
+		(property "Reference" "C25"
+			(at 215.9 117.6781 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 215.9 120.2181 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor, small US symbol"
+			(at 213.36 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e758f471-d64b-446a-8dc5-0ff1279e90f8")
+		)
+		(pin "1"
+			(uuid "967e05ef-9a14-4230-aa5d-062e8899f041")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 53.34 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b187b8a-b653-4c31-84da-fea22caca2ca")
+		(property "Reference" "#PWR067"
+			(at 49.53 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 58.42 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 53.34 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0d408d9-f02b-44a7-a12f-aa1ed3330a7c")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -16573,6 +21079,239 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 245.11 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "921c82ca-f143-452a-b2f2-83282c033c00")
+		(property "Reference" "#PWR043"
+			(at 245.11 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 245.11 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 245.11 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5160b909-541b-44eb-adc9-2ff8f82e744a")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96491ee5-7503-4bf1-bc94-406834702de6")
+		(property "Reference" "#PWR041"
+			(at 214.63 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 218.186 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 214.63 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c79a8aa6-f6d5-46c2-98fd-fc73ba9c63fd")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 114.3 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "973b471f-002f-4397-a397-75942eba6d6f")
+		(property "Reference" "#PWR065"
+			(at 26.67 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_L"
+			(at 27.178 114.3 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "070feaae-2cea-40fa-9725-fc9f10921f14")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized_Small_US")
 		(at 129.54 33.02 0)
 		(unit 1)
@@ -16735,6 +21474,162 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 245.11 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9afb2ee4-d846-436b-9074-c8eb6e920d4d")
+		(property "Reference" "#PWR044"
+			(at 245.11 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 248.666 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "01197b9e-2b87-458f-bcf0-3f5a053bf553")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 233.68 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9bade21f-5cc8-46f8-9c6d-3ac2c63bafa2")
+		(property "Reference" "#PWR061"
+			(at 233.68 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 233.68 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "311b284e-f12d-4720-9917-6b3471d2a9d6")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR061")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 109.22 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -16805,6 +21700,86 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L_Small")
+		(at 132.08 162.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e5bdbc3-582f-452d-a38d-a429b1576662")
+		(property "Reference" "L2"
+			(at 132.08 157.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L_Small"
+			(at 132.08 160.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor, small symbol"
+			(at 132.08 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d54faff4-28de-4f72-8e7a-17b6dbe54cd3")
+		)
+		(pin "2"
+			(uuid "1bb5a14a-a5ba-478b-a33e-c77904789db8")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "L2")
 					(unit 1)
 				)
 			)
@@ -16882,6 +21857,86 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 139.7 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a219ac1b-12f8-4f9c-85ed-9db4b0f06865")
+		(property "Reference" "C13"
+			(at 142.24 180.4669 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 142.24 183.0069 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "63V Pelicula"
+			(at 147.574 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a8cb5895-739f-44cf-a997-8c916165b68e")
+		)
+		(pin "1"
+			(uuid "3ce342d5-a81e-429e-b964-00d4cd09f0e4")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -17170,7 +22225,7 @@
 	)
 	(symbol
 		(lib_id "PCM_fab:PWR_FLAG")
-		(at 59.69 40.64 0)
+		(at 24.13 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17180,7 +22235,7 @@
 		(dnp no)
 		(uuid "a8a1b20c-8920-402c-837c-652499d99ed7")
 		(property "Reference" "#FLG01"
-			(at 59.69 40.64 0)
+			(at 24.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17191,7 +22246,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 65.405 36.83 0)
+			(at 29.845 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17201,7 +22256,7 @@
 			)
 		)
 		(property "Footprint" "PCM_fab:HTSSOP-16"
-			(at 59.69 40.64 0)
+			(at 24.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17212,7 +22267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 40.64 0)
+			(at 24.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17223,7 +22278,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 59.69 40.64 0)
+			(at 24.13 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17240,6 +22295,162 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 223.52 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aefd4472-0666-43f8-aebe-747a05b69d88")
+		(property "Reference" "#PWR060"
+			(at 223.52 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 227.076 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 223.52 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55b133c4-0a2e-4267-a849-2d4ee7406860")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR060")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 200.66 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af116cf1-00d3-4077-8f76-8a33d7c46ed3")
+		(property "Reference" "#PWR055"
+			(at 200.66 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 200.66 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 200.66 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b3af776-6360-452c-b082-f8fcc04eded7")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -17318,6 +22529,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 223.52 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2abe625-d38b-471d-8efc-f50a90a5a565")
+		(property "Reference" "#PWR059"
+			(at 223.52 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 223.52 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 223.52 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 223.52 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 223.52 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5c1614f-5081-4c71-a558-52c3d22b09ac")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -17406,6 +22695,164 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 38.1 158.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b56b8e1a-47aa-4d08-99d7-72ca9f2eb174")
+		(property "Reference" "C9"
+			(at 40.64 157.6069 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1000uF"
+			(at 40.64 160.1469 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "50V"
+			(at 42.545 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f60abf03-e89e-4cc8-876e-e83e3c4ff313")
+		)
+		(pin "1"
+			(uuid "9bbaa134-17fd-4aa2-8a39-678a82b75fcf")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 201.93 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b707ff03-a337-43fe-848b-ead86f7b1f1e")
+		(property "Reference" "#PWR045"
+			(at 201.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 201.93 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 201.93 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a63a766f-56e9-4228-9804-d1f4a157d531")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -17995,7 +23442,7 @@
 	)
 	(symbol
 		(lib_id "PCM_fab:PWR_FLAG")
-		(at 71.12 40.64 0)
+		(at 35.56 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18006,7 +23453,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2a88c26-57b6-48eb-85b9-44e97935bbea")
 		(property "Reference" "#FLG05"
-			(at 71.12 40.64 0)
+			(at 35.56 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18017,7 +23464,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 71.12 35.56 0)
+			(at 35.56 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18028,7 +23475,7 @@
 			)
 		)
 		(property "Footprint" "PCM_fab:HTSSOP-16"
-			(at 71.12 40.64 0)
+			(at 35.56 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18039,7 +23486,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 40.64 0)
+			(at 35.56 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18050,7 +23497,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 71.12 40.64 0)
+			(at 35.56 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18074,7 +23521,7 @@
 	)
 	(symbol
 		(lib_id "PCM_fab:PWR_FLAG")
-		(at 63.5 40.64 0)
+		(at 27.94 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18085,7 +23532,7 @@
 		(fields_autoplaced yes)
 		(uuid "c454ccdc-6021-4c2c-a159-58826cb58789")
 		(property "Reference" "#FLG02"
-			(at 63.5 40.64 0)
+			(at 27.94 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18096,7 +23543,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 63.5 35.56 0)
+			(at 27.94 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18107,7 +23554,7 @@
 			)
 		)
 		(property "Footprint" "PCM_fab:HTSSOP-16"
-			(at 63.5 40.64 0)
+			(at 27.94 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18118,7 +23565,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 40.64 0)
+			(at 27.94 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18129,7 +23576,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 63.5 40.64 0)
+			(at 27.94 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18146,6 +23593,168 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 224.79 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5624529-8b24-433d-8091-21cf640fbbff")
+		(property "Reference" "C21"
+			(at 227.33 72.5169 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 227.33 75.0569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "64fe458b-4ac8-4392-aec5-12a48d11bae9")
+		)
+		(pin "1"
+			(uuid "8c4b65c8-b59f-4d80-974a-9c722dcef0bb")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L_Small")
+		(at 132.08 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5efea4c-3ba3-4344-bcd1-3f1af8ea5533")
+		(property "Reference" "L1"
+			(at 132.08 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L_Small"
+			(at 132.08 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor, small symbol"
+			(at 132.08 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "136b002d-235e-47de-9e50-14c63232cb6a")
+		)
+		(pin "2"
+			(uuid "235315af-014a-4841-a674-279acae021f2")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -18232,8 +23841,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 68.58 41.91 180)
+		(lib_id "power:GND")
+		(at 201.93 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18241,9 +23850,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "cb905956-bff5-4768-a9c9-b648ae0e0875")
-		(property "Reference" "#PWR012"
-			(at 68.58 38.1 0)
+		(uuid "c998f7e3-a5c3-4e8e-ac22-3e51acd1f487")
+		(property "Reference" "#PWR035"
+			(at 201.93 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18253,8 +23862,8 @@
 				)
 			)
 		)
-		(property "Value" "+VDRV"
-			(at 68.58 48.26 90)
+		(property "Value" "GND_L"
+			(at 202.438 38.354 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18264,7 +23873,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 41.91 0)
+			(at 201.93 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18275,7 +23884,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 41.91 0)
+			(at 201.93 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36a92686-5229-442c-ba25-53c9b7da8eaa")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 33.02 26.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb905956-bff5-4768-a9c9-b648ae0e0875")
+		(property "Reference" "#PWR012"
+			(at 33.02 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VDRV"
+			(at 33.02 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18286,7 +23972,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 68.58 41.91 0)
+			(at 33.02 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18303,6 +23989,89 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x03")
+		(at 26.67 177.8 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cc6d2c9e-e081-4aaa-a45d-fe79cdcb9701")
+		(property "Reference" "J2"
+			(at 26.416 170.434 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TRAFO"
+			(at 26.416 172.466 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 26.67 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 26.67 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "d10a36f0-a2c9-4874-9939-222b03889a61")
+		)
+		(pin "2"
+			(uuid "6b383d00-0ccd-47ff-8370-4270374c214c")
+		)
+		(pin "1"
+			(uuid "6c32db3d-dab7-41da-97f9-680f3ec4a578")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -18390,7 +24159,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 41.91 0)
+		(at 27.94 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18400,7 +24169,7 @@
 		(dnp no)
 		(uuid "d3f01539-90e1-4785-a24f-3315a7acd268")
 		(property "Reference" "#PWR011"
-			(at 63.5 48.26 0)
+			(at 27.94 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18411,7 +24180,7 @@
 			)
 		)
 		(property "Value" "GND_P"
-			(at 63.5 45.085 90)
+			(at 27.94 29.845 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18422,7 +24191,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 41.91 0)
+			(at 27.94 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18433,7 +24202,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 41.91 0)
+			(at 27.94 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18444,7 +24213,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 41.91 0)
+			(at 27.94 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18461,6 +24230,86 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 139.7 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5a516f3-da54-4b38-bd45-12a014d27572")
+		(property "Reference" "C12"
+			(at 142.24 165.2269 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 142.24 167.7669 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "63V Pelicula"
+			(at 147.574 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8783eebc-0499-4574-be0f-8eecf567bcaf")
+		)
+		(pin "1"
+			(uuid "d9069199-a4f4-4f11-9f92-79e2aadf5e47")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -18545,6 +24394,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 224.79 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dcacb81c-9624-412f-8fc2-4cbc6161ed16")
+		(property "Reference" "C15"
+			(at 227.33 29.3369 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 227.33 31.8769 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 224.79 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3c9501fd-0ae8-471c-9663-4165bd35896b")
+		)
+		(pin "1"
+			(uuid "77f95c86-3c6a-44fa-8979-57bf29874a40")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SS14")
 		(at 41.91 17.78 180)
 		(unit 1)
@@ -18618,6 +24549,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 234.95 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "de75d0fb-c5e1-43fc-8f9f-62e3728d0f19")
+		(property "Reference" "#PWR051"
+			(at 234.95 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VBUS"
+			(at 234.95 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 234.95 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c1bcf69-5934-4f6d-bd9f-fb2f4b924466")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -18860,7 +24869,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 41.91 0)
+		(at 24.13 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18870,7 +24879,7 @@
 		(dnp no)
 		(uuid "e26b5391-4652-4384-bad6-3bd02861996d")
 		(property "Reference" "#PWR030"
-			(at 59.69 48.26 0)
+			(at 24.13 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18881,7 +24890,7 @@
 			)
 		)
 		(property "Value" "GND_L"
-			(at 59.69 48.26 90)
+			(at 24.13 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18891,7 +24900,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 41.91 0)
+			(at 24.13 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18902,7 +24911,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 41.91 0)
+			(at 24.13 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18913,7 +24922,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 59.69 41.91 0)
+			(at 24.13 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19013,6 +25022,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 201.93 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e50d9895-b0ec-45ee-9327-21b7ba8e0bf0")
+		(property "Reference" "C19"
+			(at 204.47 72.5169 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 204.47 75.0569 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "25V"
+			(at 206.375 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d94d597-1918-4934-8366-08eeaa878539")
+		)
+		(pin "1"
+			(uuid "6d886e0c-541c-4006-98fd-faece357f2c3")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 96.52 78.74 90)
 		(unit 1)
@@ -19093,6 +25183,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 224.79 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7098e36-ff8b-47cf-a50d-3486472a1c45")
+		(property "Reference" "#PWR050"
+			(at 224.79 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 228.346 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 224.79 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a346899f-3c62-4d01-870d-bbc50567c38e")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 107.95 91.44 0)
 		(unit 1)
 		(body_style 1)
@@ -19163,6 +25331,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8eb0461-8c3c-430b-966f-17bea9a08765")
+		(property "Reference" "#PWR039"
+			(at 53.34 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 56.896 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bc598db-be03-43f8-8549-0bd59e7a5e24")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -19410,6 +25656,84 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 245.11 77.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f37447ad-820d-43ae-b8e9-c7d3f7d2a760")
+		(property "Reference" "#PWR054"
+			(at 245.11 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_P"
+			(at 248.666 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e921c1dd-b298-426a-be9e-e39516202997")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -19734,6 +26058,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 200.66 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "faca409e-342b-4a12-84bb-49c3371751a7")
+		(property "Reference" "#PWR056"
+			(at 200.66 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_L"
+			(at 201.168 127.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 200.66 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d878d86e-6d05-4906-9e8e-d01fad9b519b")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 162.56 41.91 270)
 		(unit 1)
@@ -19808,6 +26209,83 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fc87daff-0d7f-45e3-85e6-7bf8491a9298")
+		(property "Reference" "#PWR068"
+			(at 59.69 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_L"
+			(at 59.182 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 53.34 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f38c493-d9f7-409b-8c12-c4604c8d04c0")
+		)
+		(instances
+			(project "MOTOR_TRIFASICO"
+				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
