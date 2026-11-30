@@ -14,13 +14,13 @@ This project implements a three-phase inverter circuit using power electronics c
   </tr>
   <tr>
     <td align="center">
-      <img src="design/Output_SE/exports/Output_SE_schematic.png" width="280" alt="KiCad schematic">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_schematic.png" width="280" alt="KiCad schematic">
     </td>
     <td align="center">
-      <img src="design/Output_SE/exports/Output_SE_3D.png" width="280" alt="KiCad PCB 3D render">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_3D.png" width="280" alt="KiCad PCB 3D render">
     </td>
     <td align="center">
-      <img src="design/Output_SE/exports/Output_SE_top.svg" width="280" alt="Top copper routing">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_top.svg" width="280" alt="Top copper routing">
     </td>
   </tr>
 </table>
