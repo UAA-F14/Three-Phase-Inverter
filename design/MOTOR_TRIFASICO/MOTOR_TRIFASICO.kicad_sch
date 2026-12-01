@@ -1293,172 +1293,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:SS14"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SS14"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "40V 1A Schottky Diode, SMA"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SS14_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SS14_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Diode_Bridge:GBU4G"
 			(pin_names
 				(offset 0)
@@ -4227,12 +4061,6 @@
 		(uuid "19904b07-b4b5-4be6-853e-41557ffc12fb")
 	)
 	(junction
-		(at 76.2 166.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2087749f-fc7b-4a27-87fa-60ab96abfee8")
-	)
-	(junction
 		(at 227.33 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4285,12 +4113,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "591b5928-3b04-4915-8422-7140dcf32f7b")
-	)
-	(junction
-		(at 67.31 176.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6015d17e-49b2-459b-9861-fb723e1e78c5")
 	)
 	(junction
 		(at 255.27 45.72)
@@ -5038,16 +4860,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 176.53) (xy 76.2 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26633cbb-c997-4a07-a8be-50fea90c81b1")
-	)
-	(wire
-		(pts
 			(xy 209.55 130.81) (xy 210.82 130.81)
 		)
 		(stroke
@@ -5175,16 +4987,6 @@
 			(type default)
 		)
 		(uuid "3b2523da-cfb0-4e79-bb30-d4a31e9c3d3a")
-	)
-	(wire
-		(pts
-			(xy 76.2 166.37) (xy 76.2 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c36c25e-2862-435a-b353-5e37018c6597")
 	)
 	(wire
 		(pts
@@ -5568,16 +5370,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 176.53) (xy 76.2 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "657ba755-8fde-4f9e-b939-87a5c433a4e8")
-	)
-	(wire
-		(pts
 			(xy 220.98 45.72) (xy 220.98 49.53)
 		)
 		(stroke
@@ -5845,16 +5637,6 @@
 			(type default)
 		)
 		(uuid "811f7f5b-90af-49d5-b297-9760b2d7a621")
-	)
-	(wire
-		(pts
-			(xy 76.2 166.37) (xy 78.74 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81d80656-697f-45d4-b2b5-fc8d0eadd384")
 	)
 	(wire
 		(pts
@@ -6618,7 +6400,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 166.37) (xy 76.2 166.37)
+			(xy 67.31 166.37) (xy 78.74 166.37)
 		)
 		(stroke
 			(width 0)
@@ -22314,85 +22096,6 @@
 			(project "MOTOR_TRIFASICO"
 				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
 					(reference "#PWR062")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SS14")
-		(at 76.2 171.45 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5cdf95dd-9bf2-40cb-b8cd-5e4ce61d82a0")
-		(property "Reference" "D5"
-			(at 82.55 169.164 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TVS 24V"
-			(at 75.438 178.308 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 71.755 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/88746/ss12.pdf"
-			(at 76.2 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 1A Schottky Diode, SMA"
-			(at 76.2 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d7e4b5d-6f3c-4460-a7b3-e1867b9cb1a6")
-		)
-		(pin "2"
-			(uuid "f89780b6-ecae-47ea-ac87-a3072aded913")
-		)
-		(instances
-			(project "MOTOR_TRIFASICO"
-				(path "/c3a89a1e-1630-4587-ae5a-c7bed4e0bccf"
-					(reference "D5")
 					(unit 1)
 				)
 			)
