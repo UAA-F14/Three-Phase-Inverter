@@ -5878,16 +5878,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 148.59) (xy 78.74 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83fe87f5-a04d-414b-a1d2-73430fcc96e9")
-	)
-	(wire
-		(pts
 			(xy 143.51 40.64) (xy 143.51 41.91)
 		)
 		(stroke
@@ -19268,7 +19258,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_DVR"
+		(property "Value" "+VDRV"
 			(at 140.462 36.068 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26842,7 +26832,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_DVR"
+		(property "Value" "+VDRV"
 			(at 138.176 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27164,7 +27154,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_DVR"
+		(property "Value" "+VDRV"
 			(at 139.446 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
