@@ -16368,7 +16368,7 @@
 		)
 		(uuid "67155157-9cd5-461b-9103-fc00ddc1f01e")
 	)
-	(label "M_F"
+	(label "M_OUT"
 		(at 48.26 120.65 0)
 		(effects
 			(font
@@ -16508,7 +16508,7 @@
 		)
 		(uuid "d56f579c-2447-4677-8d58-91f68cb3973c")
 	)
-	(label "L_F"
+	(label "L_OUT"
 		(at 48.26 123.19 0)
 		(effects
 			(font
@@ -16528,7 +16528,7 @@
 		)
 		(uuid "dad5cae4-13cb-4e2e-a4f0-9d176156989a")
 	)
-	(label "U_F"
+	(label "U_OUT"
 		(at 48.26 118.11 0)
 		(effects
 			(font
@@ -16996,7 +16996,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17154,7 +17154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 189.23 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17311,7 +17311,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 213.36 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -17579,7 +17579,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 226.06 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -17815,7 +17815,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -18129,7 +18129,7 @@
 				)
 			)
 		)
-		(property "Value" "GND_L"
+		(property "Value" "GND_P"
 			(at 142.748 92.964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18217,7 +18217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 153.67 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -18530,7 +18530,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18687,7 +18687,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 189.23 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -19479,7 +19479,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 139.7 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -19626,7 +19626,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 107.696 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19636,7 +19636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -19795,7 +19795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -19950,7 +19950,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -20032,7 +20032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 160.02 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -20111,7 +20111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20192,7 +20192,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
 			(at 55.88 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -20360,7 +20360,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 143.51 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -20520,7 +20520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 44.45 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -20601,7 +20601,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -20682,7 +20682,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 153.67 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -20997,7 +20997,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 154.94 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -21155,7 +21155,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 187.96 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -21595,7 +21595,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 166.37 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -21854,7 +21854,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -22013,7 +22013,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -22248,7 +22248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -22487,7 +22487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 153.67 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -22568,7 +22568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 151.13 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -22636,7 +22636,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22646,7 +22646,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -22845,7 +22845,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23394,7 +23394,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 213.36 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -23808,7 +23808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 34.29 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -23964,7 +23964,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23974,7 +23974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -24222,7 +24222,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 149.86 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -24303,7 +24303,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 140.97 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -24579,7 +24579,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -24738,7 +24738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D18.0mm_P7.50mm"
 			(at 67.31 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -25128,7 +25128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 220.98 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -25208,7 +25208,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -25433,7 +25433,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 91.186 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25443,7 +25443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -26034,7 +26034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -26103,7 +26103,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26113,7 +26113,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -26271,7 +26271,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
 			(at 21.59 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -26830,7 +26830,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -26909,7 +26909,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 213.36 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -27012,7 +27012,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 219.71 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27092,7 +27092,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 255.27 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -27249,7 +27249,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 187.96 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -27330,7 +27330,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 227.33 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -27411,7 +27411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 143.51 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -27569,7 +27569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 165.1 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -27639,7 +27639,7 @@
 				)
 			)
 		)
-		(property "Value" "GND_L"
+		(property "Value" "GND_P"
 			(at 144.018 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27726,7 +27726,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -28057,7 +28057,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 163.83 149.86 90)
 			(hide yes)
 			(show_name no)
@@ -28324,7 +28324,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
 			(at 20.32 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -28403,7 +28403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 91.44 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -28563,7 +28563,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 163.83 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -28798,7 +28798,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -29112,7 +29112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 142.24 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -29191,7 +29191,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 187.96 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -29338,7 +29338,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "1k"
 			(at 114.046 124.206 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29348,7 +29348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 110.49 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -29595,7 +29595,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 187.96 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -29840,7 +29840,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
 			(at 165.1 105.41 90)
 			(hide yes)
 			(show_name no)
@@ -30098,7 +30098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
 			(at 219.71 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -30245,7 +30245,7 @@
 				)
 			)
 		)
-		(property "Value" "GND_L"
+		(property "Value" "GND_P"
 			(at 140.208 136.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30332,7 +30332,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 			(at 251.46 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -30489,7 +30489,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm"
 			(at 40.64 120.65 0)
 			(hide yes)
 			(show_name no)
