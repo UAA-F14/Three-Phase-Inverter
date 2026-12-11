@@ -3,25 +3,38 @@
 This project implements a three-phase inverter circuit using power electronics components. The design allows for the conversion of DC power to three-phase AC power, which is commonly used in industrial applications and motor drives.
 
 
-## Output Single Ended
+## Technical Specifications
 
 
 <table>
   <tr>
     <th align="center">Schematic Render</th>
     <th align="center">PCB 3D Render</th>
-    <th align="center">Top Copper</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="design/MOTOR_TRIFASICO/exports/PCB_schematic.png" width="280" alt="KiCad schematic">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_schematic.png" width="420" alt="KiCad schematic">
     </td>
     <td align="center">
-      <img src="design/MOTOR_TRIFASICO/exports/PCB_3D.png" width="280" alt="KiCad PCB 3D render">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_3D.png" width="420" alt="KiCad PCB 3D render">
     </td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <th align="center">Top Copper</th>
+    <th align="center">Bottom Copper</th>
+  </tr>
+  <tr>
     <td align="center">
-      <img src="design/MOTOR_TRIFASICO/exports/PCB_top.svg" width="280" alt="Top copper routing">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_top.svg" width="420" alt="Top copper routing">
     </td>
+      <td align="center">
+      <img src="design/MOTOR_TRIFASICO/exports/PCB_bottom.svg" width="420" alt="Bottom copper routing">
+    </td>
+
   </tr>
 </table>
 
