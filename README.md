@@ -27,32 +27,33 @@ This project implements a three-phase inverter circuit using power electronics c
 
 ## Directory structure
 ```
+
+├── code
+│   ├── image.png
+│   ├── readme.md
+│   └── THREE_PHASE_INVERTER
+│       ├── Core
+│       │   ├── Inc
+│       │   │   ├── main.h
+│       │   └── Src
+│       │       ├── main.c
+│       │       ├── syscalls.c
+│       │       ├── sysmem.c
+│       │       └── system_stm32h5xx.c
 ├── design
 │   ├── KicadLib
-│   ├── Output_Diff
-│   │   ├── exports
-│   │   │   ├── Output_Diff_3D.png
-│   │   │   ├── Output_Diff_schematic.pdf
-│   │   ├── Output_Diff.kicad_pcb
-│   │   ├── Output_Diff.kicad_pro
-│   │   ├── Output_Diff.kicad_sch
-│   ├── Output_SE
-│   │   ├── exports
-│   │   │   ├── Output_SE_3D.png
-│   │   │   ├── Output_SE_schematic.pdf
-│   │   ├── Output_SE.kicad_pcb
-│   │   ├── Output_SE.kicad_pro
-│   │   ├── Output_SE.kicad_sch
+│   │   ├── Motor_3Phase.kicad_sym
+│   │   └── STM32-Pill
+│   ├── MOTOR_TRIFASICO
+│   │   ├── MOTOR_TRIFASICO.kicad_pcb
+│   │   ├── MOTOR_TRIFASICO.kicad_pro
+│   │   ├── MOTOR_TRIFASICO.kicad_sch
+│   │   ├── README.md
+│   │   └── sym-lib-table
+│   ├── MOTOR_TRIFASICO_RevE_referencia.png
 │   └── Xport.py
-├── doc
-├── README.md
-└── src
-
-
+└── README.md
 ```
-- `Output_SE.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for single-ended output
-- `Output_Diff.kicad_sch` / `.kicad_pcb` / `.kicad_pro` — KiCad design for differential output
-- `Xport.py` — Python script for exporting KiCad files to images and PDFs
 
 
 
